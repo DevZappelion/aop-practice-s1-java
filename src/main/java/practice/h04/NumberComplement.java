@@ -1,6 +1,6 @@
-package homework.h04;
+package practice.h04;
 
-class Solution {
+class NumberComplement {
     public int findComplement(int num) {
         int mask = 1;
 

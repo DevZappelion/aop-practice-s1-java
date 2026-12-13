@@ -1,6 +1,6 @@
-package homework.h04;
+package practice.h04;
 
-class Solution {
+class HammingDistance {
     public int hammingDistance(int x, int y) {
         int xor = x ^ y;
         int count = 0;
