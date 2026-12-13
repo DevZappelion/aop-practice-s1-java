@@ -1,8 +1,8 @@
-package homework.h05;
+package practice.h05;
 
 import java.util.Arrays;
 
-public class T1 {
+public class MaximumProductDifferenceBetweenTwoPairs {
     public int maxProductDifference(int[] nums) {
         Arrays.sort(nums);
 

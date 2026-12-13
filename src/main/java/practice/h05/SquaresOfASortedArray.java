@@ -1,6 +1,6 @@
-package homework.h09;
+package practice.h09;
 
-public class T2 {
+public class SquaresOfASortedArray {
     public int[] sortedSquares(int[] nums) {
         int n = nums.length;
         int[] result = new int[n];
