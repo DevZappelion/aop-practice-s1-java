@@ -1,4 +1,28 @@
-package practice.h08;
+package practice.h09;
+
+// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 public class CountPairsWhoseSumIsLessThanTarget {
+    public int countPairs(List<Integer> nums, int target) {
+        List<Integer> sorted = new ArrayList<>(nums);
+        Collections.sort(sorted);
+
+        int left = 0;
+        int right = sorted.size() - 1;
+        int count = 0;
+
+        while (left < right) {
+            if (sorted.get(left) + sorted.get(right) < target) {
+                count += right - left;
+                left++;
+            } else {
+                right--;
+            }
+        }
+
+        return count;
+    }
 }
