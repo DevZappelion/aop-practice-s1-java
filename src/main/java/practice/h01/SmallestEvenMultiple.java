@@ -1,8 +1,8 @@
-package homework.h07;
+package practice.h01;
 
 // base
 // https://leetcode.com/problems/smallest-even-multiple/
-public class T1 {
+public class SmallestEvenMultiple {
 
     public int smallestEvenMultiple(int n) {
         if (n % 2 == 0) {
