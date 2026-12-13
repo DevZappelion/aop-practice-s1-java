@@ -1,4 +1,33 @@
-package practice.h012;
 
-public class HeightChecker {
+package practice.h12;
+
+// https://leetcode.com/problems/relative-sort-array/
+import java.util.Arrays;
+
+public class RelativeSortArray {
+    public int[] relativeSortArray(int[] arr1, int[] arr2) {
+        int[] count = new int[1001];
+
+        for (int num : arr1) {
+            count[num]++;
+        }
+
+        int index = 0;
+
+        for (int num : arr2) {
+            while (count[num] > 0) {
+                arr1[index++] = num;
+                count[num]--;
+            }
+        }
+
+        for (int num = 0; num < count.length; num++) {
+            while (count[num] > 0) {
+                arr1[index++] = num;
+                count[num]--;
+            }
+        }
+
+        return arr1;
+    }
 }
