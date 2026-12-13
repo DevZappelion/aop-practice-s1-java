@@ -1,10 +1,12 @@
-package homework.h03;
+package practice.h03;
 
-class Solution {
+// base
+// https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/
+public class AverageSalaryExcludingTheMinimumAndMaximumSalary {
     public double average(int[] salary) {
         int min = salary[0];
         int max = salary[0];
-        int sum = 0;S
+        int sum = 0;
 
         for (int s : salary) {
             sum += s;
@@ -18,6 +20,6 @@ class Solution {
             }
         }
 
-        return (double)(sum - min - max) / (salary.length - 2);
+        return (double) (sum - min - max) / (salary.length - 2);
     }
 }
