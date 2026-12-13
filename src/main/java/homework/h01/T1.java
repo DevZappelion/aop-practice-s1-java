@@ -1,14 +1,12 @@
-package homework.h07;
+package homework.h01;
+
+import homework.h00.Lib;
 
 // base
-// https://leetcode.com/problems/smallest-even-multiple/
+// https://leetcode.com/problems/palindrome-number/
 public class T1 {
-
-    public int smallestEvenMultiple(int n) {
-        if (n % 2 == 0) {
-            return n;
-        } else {
-            return n * 2;
-        }
-    }
+  static void main() {
+    System.out.println("homework 1");
+    System.out.println(Lib.message);
+  }
 }

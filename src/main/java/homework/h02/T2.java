@@ -1,7 +1,11 @@
 package homework.h02;
 
+import homework.h00.Lib;
+
 // advanced
-//https://leetcode.com/problems/a-number-after-a-double-reversal/
-public boolean isSameAfterReversals(int num) {
-    return num == 0 || num % 10 != 0;
+// https://leetcode.com/problems/divide-two-integers/
+public class T2 {
+  static void main() {
+    System.out.println(Lib.message);
+  }
 }
