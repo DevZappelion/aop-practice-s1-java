@@ -1,8 +1,8 @@
 package practice.h14;
 
-// https://leetcode.com/problems/implement-queue-using-stacks/
 import java.util.Stack;
 
+// https://leetcode.com/problems/implement-queue-using-stacks/
 public class ImplementQueueUsingStacks {
     private Stack<Integer> input = new Stack<>();
     private Stack<Integer> output = new Stack<>();
