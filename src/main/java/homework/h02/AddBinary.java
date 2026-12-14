@@ -2,7 +2,7 @@ package homework.h02;
 
 // base
 // https://leetcode.com/problems/add-binary/
-public class T1 {
+public class AddBinary {
     public String addBinary(String a, String b) {
         StringBuilder result = new StringBuilder();
 
