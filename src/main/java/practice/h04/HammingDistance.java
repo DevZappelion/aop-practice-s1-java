@@ -1,5 +1,6 @@
 package practice.h04;
 
+//https://leetcode.com/problems/hamming-distance/
 class HammingDistance {
     public int hammingDistance(int x, int y) {
         int xor = x ^ y;
