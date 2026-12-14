@@ -1,10 +1,11 @@
 package practice.h09;
 
-// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
+
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
+// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
 public class CountPairsWhoseSumIsLessThanTarget {
     public int countPairs(List<Integer> nums, int target) {
         List<Integer> sorted = new ArrayList<>(nums);
