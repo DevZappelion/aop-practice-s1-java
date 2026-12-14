@@ -2,7 +2,7 @@ package homework.h06;
 
 // base
 // https://leetcode.com/problems/reverse-words-in-a-string-iii/
-public class T1 {
+public class ReverseWordsInAStrings {
 
   public String reverseWords(String s) {
     char[] chars = s.toCharArray();

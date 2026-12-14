@@ -2,7 +2,7 @@ package homework.h06;
 
 // advanced
 // https://leetcode.com/problems/string-to-integer-atoi/
-public class T2 {
+public class StringToIntegerAtoi {
 
     public int myAtoi(String s) {
         int i = 0;
