@@ -1,4 +1,4 @@
-package practice.h13;
+package practice.h013;
 
 // https://leetcode.com/problems/first-bad-version/
 public class FirstBadVersion extends VersionControl {

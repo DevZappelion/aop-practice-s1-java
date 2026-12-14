@@ -1,5 +1,5 @@
 
-package practice.h11;
+package practice.h011;
 
 // https://leetcode.com/problems/majority-element/
 public class MajorityElement {

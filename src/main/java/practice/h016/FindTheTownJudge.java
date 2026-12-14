@@ -1,4 +1,4 @@
-package practice.h16;
+package practice.h016;
 
 // https://leetcode.com/problems/find-the-town-judge/
 public class FindTheTownJudge {

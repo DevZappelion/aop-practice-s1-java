@@ -1,5 +1,5 @@
 
-package practice.h12;
+package practice.h012;
 
 // https://leetcode.com/problems/relative-sort-array/
 import java.util.Arrays;

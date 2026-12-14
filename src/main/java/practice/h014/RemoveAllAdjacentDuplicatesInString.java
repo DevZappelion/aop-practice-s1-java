@@ -1,4 +1,4 @@
-package practice.h14;
+package practice.h014;
 
 // https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/
 public class RemoveAllAdjacentDuplicatesInString {

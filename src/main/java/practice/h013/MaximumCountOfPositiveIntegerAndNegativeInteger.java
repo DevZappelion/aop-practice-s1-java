@@ -1,4 +1,4 @@
-package practice.h13;
+package practice.h013;
 
 // https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/
 public class MaximumCountOfPositiveIntegerAndNegativeInteger {

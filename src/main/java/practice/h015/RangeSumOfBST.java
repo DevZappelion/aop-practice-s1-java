@@ -1,4 +1,4 @@
-package practice.h15;
+package practice.h015;
 
 // https://leetcode.com/problems/range-sum-of-bst/
 public class RangeSumOfBST {

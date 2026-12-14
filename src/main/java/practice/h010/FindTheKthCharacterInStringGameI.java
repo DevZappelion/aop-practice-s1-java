@@ -1,4 +1,4 @@
-package practice.h10;
+package practice.h010;
 
 // https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/
 public class FindTheKthCharacterInStringGameI {

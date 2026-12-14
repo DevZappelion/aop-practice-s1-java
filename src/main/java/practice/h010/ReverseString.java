@@ -1,5 +1,5 @@
 
-package practice.h10;
+package practice.h010;
 
 // https://leetcode.com/problems/reverse-string/
 public class ReverseString {

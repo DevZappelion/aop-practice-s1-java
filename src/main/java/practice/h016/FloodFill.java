@@ -1,4 +1,4 @@
-package practice.h16;
+package practice.h016;
 
 // https://leetcode.com/problems/flood-fill/
 public class FloodFill {

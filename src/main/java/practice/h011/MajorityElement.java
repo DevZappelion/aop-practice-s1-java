@@ -1,5 +1,5 @@
 
-package practice.h11;
+package practice.h011;
 
 // https://leetcode.com/problems/missing-number/
 public class MissingNumber {

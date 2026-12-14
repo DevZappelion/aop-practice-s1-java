@@ -1,5 +1,5 @@
 
-package practice.h12;
+package practice.h012;
 
 // https://leetcode.com/problems/height-checker/
 import java.util.Arrays;
