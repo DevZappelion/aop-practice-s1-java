@@ -2,6 +2,7 @@ package practice.h05;
 
 import java.util.Arrays;
 
+//https://leetcode.com/problems/maximum-product-difference-between-two-pairs/
 public class MaximumProductDifferenceBetweenTwoPairs {
     public int maxProductDifference(int[] nums) {
         Arrays.sort(nums);

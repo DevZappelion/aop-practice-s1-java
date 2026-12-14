@@ -1,5 +1,6 @@
 package practice.h09;
 
+//https://leetcode.com/problems/squares-of-a-sorted-array/
 public class SquaresOfASortedArray {
     public int[] sortedSquares(int[] nums) {
         int n = nums.length;
