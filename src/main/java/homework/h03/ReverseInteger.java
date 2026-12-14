@@ -2,7 +2,7 @@ package homework.h03;
 
 // advanced
 // https://leetcode.com/problems/reverse-integer/
-public class T2 {
+public class ReverseInteger {
     public int reverse(int x) {
         int result = 0;
 
