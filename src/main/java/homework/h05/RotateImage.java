@@ -3,7 +3,7 @@ package homework.h05;
 
 // advanced
 // https://leetcode.com/problems/rotate-image/
-public class T2 {
+public class RotateImage {
     public void rotate(int[][] matrix) {
         int n = matrix.length;
 

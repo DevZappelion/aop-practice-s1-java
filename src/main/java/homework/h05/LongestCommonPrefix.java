@@ -2,7 +2,7 @@ package homework.h05;
 
 // base
 // https://leetcode.com/problems/longest-common-prefix/
-public class T1 {
+public class LongestCommonPrefix {
   public String longestCommonPrefix(String[] strs) {
     if (strs == null || strs.length == 0) {
       return "";
