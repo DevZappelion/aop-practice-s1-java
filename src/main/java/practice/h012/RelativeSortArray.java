@@ -1,22 +1,32 @@
 
 package practice.h012;
 
-// https://leetcode.com/problems/height-checker/
-import java.util.Arrays;
+// https://leetcode.com/problems/relative-sort-array/
 
-public class HeightChecker {
-    public int heightChecker(int[] heights) {
-        int[] expected = heights.clone();
-        Arrays.sort(expected);
+public class RelativeSortArray {
+    public int[] relativeSortArray(int[] arr1, int[] arr2) {
+        int[] count = new int[1001];
 
-        int count = 0;
+        for (int num : arr1) {
+            count[num]++;
+        }
 
-        for (int i = 0; i < heights.length; i++) {
-            if (heights[i] != expected[i]) {
-                count++;
+        int index = 0;
+
+        for (int num : arr2) {
+            while (count[num] > 0) {
+                arr1[index++] = num;
+                count[num]--;
             }
         }
 
-        return count;
+        for (int num = 0; num < count.length; num++) {
+            while (count[num] > 0) {
+                arr1[index++] = num;
+                count[num]--;
+            }
+        }
+
+        return arr1;
     }
 }

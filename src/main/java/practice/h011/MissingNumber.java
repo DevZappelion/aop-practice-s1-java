@@ -2,7 +2,7 @@
 package practice.h011;
 
 // https://leetcode.com/problems/majority-element/
-public class MajorityElement {
+public class MissingNumber {
     public int majorityElement(int[] nums) {
         int candidate = 0;
         int count = 0;
