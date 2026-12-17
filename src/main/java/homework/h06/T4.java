@@ -1,4 +1,3 @@
 package homework.h06;
 
-public class T4 {
-}
+public class T4 {}

@@ -1,24 +1,23 @@
-
 package practice.h011;
 
 // https://leetcode.com/problems/majority-element/
 public class MissingNumber {
-    public int majorityElement(int[] nums) {
-        int candidate = 0;
-        int count = 0;
+  public int majorityElement(int[] nums) {
+    int candidate = 0;
+    int count = 0;
 
-        for (int num : nums) {
-            if (count == 0) {
-                candidate = num;
-            }
+    for (int num : nums) {
+      if (count == 0) {
+        candidate = num;
+      }
 
-            if (num == candidate) {
-                count++;
-            } else {
-                count--;
-            }
-        }
-
-        return candidate;
+      if (num == candidate) {
+        count++;
+      } else {
+        count--;
+      }
     }
+
+    return candidate;
+  }
 }
