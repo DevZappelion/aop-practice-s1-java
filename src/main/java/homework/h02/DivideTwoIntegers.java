@@ -13,7 +13,7 @@ public class DivideTwoIntegers {
 
     int result = 0;
 
-    while (a >= b){
+    while (a >= b) {
       long temp = b;
       int multiple = 1;
 

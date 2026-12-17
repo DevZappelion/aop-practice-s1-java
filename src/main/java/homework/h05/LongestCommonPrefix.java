@@ -19,6 +19,6 @@ public class LongestCommonPrefix {
         }
       }
     }
-    return  prefix;
+    return prefix;
   }
 }
